@@ -1,4 +1,7 @@
 ---
+genres:
+  - platformer
+  - puzzle
 post: https://github.com/starzonmyarmz/js13k-2018#post-mortem
 # See github.com/js13kGames/hello-world for supported frontmatter
 ---
